@@ -1,0 +1,5 @@
+myenv/
+.env
+app.log
+app/static/audio
+app/__pycache__
